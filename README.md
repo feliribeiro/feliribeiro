@@ -31,13 +31,6 @@ Troubleshooting, log analysis, and QA testing alongside the development team.
 
 <br/>
 
-## 🔬 Projects & Research
-
-- **Digital Health for SUS (Undergraduate Research)** — Research fellow developing data intelligence software for Brazil's public health system, covering database modeling, requirements gathering, and technical documentation.
-- **AGES (Software Engineering Experimental Agency)** — Full-stack management dashboard for the Civil Police, built with Scrum from architecture design to automated testing and delivery.
-
-<br/>
-
 ## 📈 GitHub Stats
 
 <div align="center">
