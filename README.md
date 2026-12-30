@@ -1,12 +1,12 @@
 # Hi there, I'm Felipe Ribeiro 👋
 
-Software Engineering student at **PUCRS** (Porto Alegre, Brazil), currently a Software Engineer Junior at NTT DATA.
+Software Engineering student at **PUCRS** (Porto Alegre, Brazil), currently a Software Engineer at NTT DATA.
 
 <br/>
 
 ## 👨‍💻 About Me
 
-- 🔭 Currently @ **NTT DATA Business Solutions** as a Software Engineer Junior
+- 🔭 Currently @ **NTT DATA Business Solutions** as a Software Engineer
 - 🏛️ Previously Software Engineer @ **RCI - Analytics Intelligence**; API test automation & E2E testing for government systems (PROCERGS); process automation with Python (Dell Technologies)
 - 🎓 B.Sc. in Software Engineering @ PUCRS
 - 📫 Reach me at **felipe.ribeiro05@outlook.com**
@@ -35,13 +35,6 @@ Troubleshooting, log analysis, and QA testing alongside the development team.
 
 - **Digital Health for SUS (Undergraduate Research)** — Research fellow developing data intelligence software for Brazil's public health system, covering database modeling, requirements gathering, and technical documentation.
 - **AGES (Software Engineering Experimental Agency)** — Full-stack management dashboard for the Civil Police, built with Scrum from architecture design to automated testing and delivery.
-
-<br/>
-
-## 📜 Certifications
-
-- IBM · Data Science Foundations – Level 2 (V2)
-- Scrum Foundation Professional Certification (SFPC) · 2024
 
 <br/>
 
